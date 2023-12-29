@@ -1,5 +1,9 @@
 # Password Fields
 
+This plugin contains:
+
+* [One-Time Password](https://github.com/kinnara-digital-studio/kecak-plugins-password-fields/wiki/Home/_edit#one-time-password)
+
 ## One-Time Password
 
 ### Plugin Type
@@ -29,13 +33,35 @@ Generate random password and send the password through email, SMS, or messengers
 
 ## One-Time Password Binder
 
+### Plugin Type
+* Form Load Binder
+
+## One-Time Password Validator
+
+### Plugin Type
+* Element Validator
+
 ## JWT One-Time Password Binder
+
+### Plugin Type
+* Form Load Binder
 
 ## JWT One-Time Password Validator
 
-## JWT One-Time Password Hash Variable
+### Plugin Type
+* Element Validator
 
 
+
+## One-Time Password Hash Variable
+
+![image](https://github.com/kinnara-digital-studio/kecak-plugins-password-fields/assets/5206195/85240ea6-0850-4c94-b60f-08da903c9bd9)
+
+### Plugin Type
+* Hash Variable
+
+### Usage
+`#oneTimePassword#`
 
 ### Version History
 *  **1.0.0**
