@@ -79,6 +79,6 @@ Can be used in _Notification Tool_ to put generated password.
 ### Usage
 `#oneTimePassword#`
 
-### Version History
+# Version History
 *  **1.0.0**
    * Initial creation
