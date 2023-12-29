@@ -1,0 +1,42 @@
+# Password Fields
+
+## One-Time Password
+
+### Plugin Type
+* Form Element
+
+### Overview
+Generate random password and send the password through email, SMS, or messengers.
+
+![image](https://github.com/kinnara-digital-studio/kecak-plugins-password-fields/assets/5206195/0bc495e2-7440-400d-be64-f7807f47ca06)
+
+
+### Plugin Properties
+* _ID_ - Field ID, mandatory
+* _Label_ - Field label, element's name
+* _Token Load Binder_ - Load Binder Plugin responsible to generate password
+* _Ignore Nonce Validation_ -
+* _Validator_ - Validator Plugin to validate generated password
+* _Size_ - Element's width
+* _Generate Token Button Label_ - Generate button's label
+* _Message On Token Generation Success_ - Message when password generation is successful
+* _Debug_ - Show more message in console logs
+* _Workflow Variable_ - Store value in workflow variable
+* _Notification Tool_ - Tool Plugin to send generated password
+
+### Setup Properties
+1. 
+
+## One-Time Password Binder
+
+## JWT One-Time Password Binder
+
+## JWT One-Time Password Validator
+
+## JWT One-Time Password Hash Variable
+
+
+
+### Version History
+*  **1.0.0**
+   * Initial creation
