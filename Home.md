@@ -27,7 +27,7 @@ Generate random password and send the password through email, SMS, or messengers
 * _Size_ - Element's width
 * _Generate Token Button Label_ - Generate button's label
 * _Message On Token Generation Success_ - Message when password generation is successful
-* _Debug_ - Show more message in console logs
+* _Debug_ - Show more messages in console logs
 * _Workflow Variable_ - Store value in workflow variable
 * _Notification Tool_ - Tool Plugin to send generated password
 
