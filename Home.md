@@ -22,7 +22,7 @@ Generate random password and send the password through email, SMS, or messengers
 * _ID_ - Field ID, mandatory
 * _Label_ - Field label, element's name
 * _Token Load Binder_ - Load Binder Plugin responsible to generate password
-* _Ignore Nonce Validation_ -
+* _Ignore Nonce Validation_
 * _Validator_ - Validator Plugin to validate generated password
 * _Size_ - Element's width
 * _Generate Token Button Label_ - Generate button's label
@@ -43,8 +43,8 @@ Generate random password and store the value into DB field. Need to be paired wi
 * _Digits Token_ - Password length
 * _Expires (In Minutes)_ - How long the password is valid until expires (in minutes)
 * _Numeric_ - Includes numbers in password
-* _Upper Case_ - Includes upper case letters in password
-* _Lower Case_ - Includes lower case letters in password
+* _Upper_ - Includes upper case letters in password
+* _Lower_ - Includes lower case letters in password
 * _Special_ - Includes special characters in password
 
 ## One-Time Password Validator
@@ -67,8 +67,8 @@ Generate random password and store the value in server's session using JWT. Need
 * _Digits Token_ - Password length
 * _Expires (In Minutes)_ - How long the password is valid until expires (in minutes)
 * _Numeric_ - Includes numbers in password
-* _Upper Case_ - Includes upper case letters in password
-* _Lower Case_ - Includes lower case letters in password
+* _Upper_ - Includes upper case letters in password
+* _Lower_ - Includes lower case letters in password
 * _Special_ - Includes special characters in password
 
 ## JWT One-Time Password Validator
