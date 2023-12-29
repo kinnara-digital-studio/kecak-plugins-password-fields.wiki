@@ -85,5 +85,4 @@ Can be used in _Notification Tool_ to send generated password.
 `#oneTimePassword#`
 
 # Version History
-*  **1.0.0**
-   * Initial creation
+*  Initial creation
