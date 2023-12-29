@@ -39,6 +39,14 @@ Load Binder
 ### Overview
 Generate random password and store the value into DB field. Need to be paired with [One-Time Password Validator](https://github.com/kinnara-digital-studio/kecak-plugins-password-fields/wiki#one-time-password-validator) for validation during submitting the form.
 
+### Plugin Properties
+* _Digits Token_ - Password length
+* _Expires (In Minutes)_ - How long the password is valid until expires (in minutes)
+* _Numeric_ - Includes numbers in password
+* _Upper Case_ - Includes upper case letters in password
+* _Lower Case_ - Includes lower case letters in password
+* _Special_ - Includes special characters in password
+
 ## One-Time Password Validator
 
 ### Plugin Type
