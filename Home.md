@@ -2,6 +2,7 @@
 
 This plugin contains:
 
+* [[One-Time Password]]
 * [One-Time Password](https://github.com/kinnara-digital-studio/kecak-plugins-password-fields/wiki#one-time-password)
 * [One-Time Password Binder](https://github.com/kinnara-digital-studio/kecak-plugins-password-fields/wiki#one-time-password-binder)
 * [One-Time Password Validator](https://github.com/kinnara-digital-studio/kecak-plugins-password-fields/wiki#one-time-password-validator)
